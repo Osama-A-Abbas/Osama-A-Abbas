@@ -1,8 +1,8 @@
-## 👋 Hi there, I'm Osama Abbas
+## Welcome, I'm Osama Abbas
 
-### 🧑‍💻 Backend Developer | Software Engineer | DevOps
+### | Software Engineer | Full-Stack Developer | DevOps
 
-I'm a passionate backend developer and software engineer with a touch of DevOps. I've recently gained experience in full-stack development and data analysis, and I'm always looking to grow, collaborate, and contribute to meaningful projects.
+Software Engineer specialized in Full-Stack Development, DevOps and Product Engineering. Core strengths in problem-solving and analysis, to translate complex business requirements into well-architected solutions. Experienced with microservices, cloud/server-based systems, integrations, and delivering projects from concept to production. Thrives in fast-changing environments, working directly with stakeholders and taking the initiative to own outcomes. Combines technical execution with product and business understanding. Skilled in automating development and deployment with CI/CD pipelines, and in leveraging AI tools to improve efficiency and quality.
 
 ---
 
