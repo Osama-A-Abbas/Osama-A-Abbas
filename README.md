@@ -4,6 +4,8 @@
 
 Software Engineer specialized in Full-Stack Development, DevOps and Product Engineering. Core strengths in problem-solving and analysis, to translate complex business requirements into well-architected solutions. Experienced with microservices, cloud/server-based systems, integrations, and delivering projects from concept to production. Thrives in fast-changing environments, working directly with stakeholders and taking the initiative to own outcomes. Combines technical execution with product and business understanding. Skilled in automating development and deployment with CI/CD pipelines, and in leveraging AI tools to improve efficiency and quality.
 
+Inactivity gap in my profile due to switching to a separate private company account while I was at Aajil. 
+
 ---
 
 ### 🧰 Tech Stack & Tools
