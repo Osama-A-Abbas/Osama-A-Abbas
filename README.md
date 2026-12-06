@@ -103,13 +103,6 @@ Inactivity gap in my profile due to switching to a separate private company acco
 
 ![Visitor Badge](https://komarev.com/ghpvc/?username=Osama-A-Abbas&style=flat-square&color=blue)
 
-
-### 🌱 Currently Exploring
-- 🐳 Docker & Containerization
-- 🔁 GitHub Actions & CI/CD ✅
-- 🚀 Auto-Deployment workflows ✅
-- React & TypeScript 
-
 ---
 
 ### 📫 Let's Connect
